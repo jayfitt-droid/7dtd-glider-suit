@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1 - 2026-12-13
+
+### Fixed
+
+- **7 Days to Die v3.5.** The wings would not open on v3.5: the game changed
+  the method the mod uses to start the glide buff. The same download now works
+  on v3.4 and v3.5.
+
 ## 1.0.0-beta - 2026-10-27
 
 `ModInfo.xml` says 1.0.0. Built for 7 Days to Die v3.4 (b6). Multiplayer was

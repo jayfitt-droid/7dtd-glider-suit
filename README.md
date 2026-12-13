@@ -1,11 +1,11 @@
 # Glider Suit
 
-A chest-armor ("Outfit") modification for **7 Days to Die v3.4**, for single player
+A chest-armor ("Outfit") modification for **7 Days to Die v3.4 and v3.5**, for single player
 and multiplayer (peer-hosted games and dedicated servers), that unfolds into
 a homemade hang glider. Press Jump in mid-air, and a harness and a pair of
 tarp-and-tent-pole wings open on your back.
 
-> **Status: 1.0.0-beta** (the game shows 1.0.0). Built for v3.4 (b6).
+> **Status: 1.0.1.** Works on v3.4 and v3.5 (one download for both); tested on v3.5 (b16).
 > Flight, crashes, landings, folding, water, ladders, weapons, dying in the air
 > and the worn visuals have been tested in single player. Multiplayer has been
 > tested with two players on a dedicated server and in a peer-hosted game: each
